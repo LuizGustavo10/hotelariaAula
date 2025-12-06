@@ -1,0 +1,33 @@
+.superior{
+    background-color: black;
+    background-image: url(https://t4.ftcdn.net/jpg/00/68/58/53/360_F_68585367_xTggEH5k8hWZbR9imVJHUk1xIHBc634u.jpg) !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+.menu{
+    background-color: rgb(3, 54, 93);
+    color: white;
+    height: 100vh;  /*altura da pagina*/
+}
+
+.menu li{
+    list-style: none;
+    margin-bottom: 10px;
+}
+.menu li a{
+    color: white;
+    text-decoration: none; /*tira decoração*/
+}
+/* quando passar o mouse */
+.menu li a:hover{
+    color: cornflowerblue;
+}
+
+/* na resolução de celular */
+@media(max-width: 768px){
+    /* display none irá fazer o menu lateral sumir */
+    .menu{
+        display: none;
+    }
+}
+
