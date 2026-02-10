@@ -3,7 +3,7 @@
     
     //receber o cpf e senha do fronend(name) por requisição
     $cpf = $_REQUEST['cpf'];
-    $senha = $_REQUEST['senha'];
+    $senha = $_REQUEST['senha'];  
 
     echo "<h2> Seu cpf é $cpf e senha é $senha </h2>";
 

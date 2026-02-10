@@ -23,7 +23,7 @@
         
             <div class="mb-3">
             <label class="form-label">CPF: </label>
-            <input name="cpf" type="text" class="form-control cpf" placeholder="Insira o CPF">
+            <input name="cpf" type="text" class="form-control" placeholder="Insira o CPF">
         </div>
 
               <div class="mb-3">
